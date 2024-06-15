@@ -1,4 +1,4 @@
-Welcome to the # Flame_killer wiki!
+# Welcome to the Flame_killer wiki!
 
 ## 🔴**UNDER DEVELOPMENT!!**🔴
 
