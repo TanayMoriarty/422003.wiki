@@ -4,11 +4,10 @@
 
 ### Estimated time to complete 3months roughly
 
-> JavaScript developer : ## _Tanay_
+### > JavaScript developer : _Tanay_
+### > Html developer : _Tanay & **Bhargav**_
 
-> Html developer : ## _Tanay & Bhargav_
-
-> CSS developer : ## _Bhargav_
+### > CSS developer :  _**Bhargav**_
 
 Special Thanks to:
 
